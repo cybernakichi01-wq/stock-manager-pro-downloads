@@ -8,6 +8,10 @@ Installateurs officiels de Stock Manager Pro.
 - [Linux Ubuntu / Debian 64 bits — paquet .deb](https://github.com/cybernakichi01-wq/stock-manager-pro-downloads/releases/latest/download/Stock-Manager-Pro-Linux-amd64.deb)
 - [Toutes les versions et notes de publication](https://github.com/cybernakichi01-wq/stock-manager-pro-downloads/releases)
 
+## Application mobile
+
+[Ouvrir la page Expo de la build mobile](https://expo.dev/accounts/alphanakchidine/projects/stock-manager-mobile/builds/d63172db-cc8e-4959-8bf0-a6c9363ff0f0)
+
 ## Installation
 
 ### Windows
