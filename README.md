@@ -2,6 +2,8 @@
 
 Installateurs officiels de Stock Manager Pro.
 
+Pour retrouver facilement cette page, recherchez **alpha-dev-nakchidine** ou **Stock Manager Pro téléchargement**.
+
 ## Téléchargement
 
 - [Windows — installateur .exe](https://github.com/cybernakichi01-wq/stock-manager-pro-downloads/releases/latest/download/Stock-Manager-Pro-Windows-Setup.exe)
